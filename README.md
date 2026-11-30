@@ -341,6 +341,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/kamranp03/LeetCode-Problem/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3312-sorted-gcd-pair-queries](https://github.com/kamranp03/LeetCode-Problem/tree/master/3312-sorted-gcd-pair-queries) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/kamranp03/LeetCode-Problem/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3469-find-minimum-cost-to-remove-array-elements](https://github.com/kamranp03/LeetCode-Problem/tree/master/3469-find-minimum-cost-to-remove-array-elements) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/kamranp03/LeetCode-Problem/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3483-unique-3-digit-even-numbers](https://github.com/kamranp03/LeetCode-Problem/tree/master/3483-unique-3-digit-even-numbers) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/kamranp03/LeetCode-Problem/tree/master/3513-number-of-unique-xor-triplets-i) |
@@ -816,6 +817,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2597-the-number-of-beautiful-subsets](https://github.com/kamranp03/LeetCode-Problem/tree/master/2597-the-number-of-beautiful-subsets) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/kamranp03/LeetCode-Problem/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/kamranp03/LeetCode-Problem/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
+| [3469-find-minimum-cost-to-remove-array-elements](https://github.com/kamranp03/LeetCode-Problem/tree/master/3469-find-minimum-cost-to-remove-array-elements) |
 | [3665-twisted-mirror-path-count](https://github.com/kamranp03/LeetCode-Problem/tree/master/3665-twisted-mirror-path-count) |
 | [3693-climbing-stairs-ii](https://github.com/kamranp03/LeetCode-Problem/tree/master/3693-climbing-stairs-ii) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/kamranp03/LeetCode-Problem/tree/master/3882-minimum-xor-path-in-a-grid) |
