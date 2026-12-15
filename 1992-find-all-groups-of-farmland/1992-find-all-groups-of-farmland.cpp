@@ -1,7 +1,6 @@
 class Solution {
 public:
     int n, m;
-
     void dfs(vector<vector<int>>& land, int i, int j, vector<vector<bool>>& vis,
              int& minRow, int& minCol, int& maxRow, int& maxCol) {
 
