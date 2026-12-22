@@ -325,6 +325,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2029-stone-game-ix](https://github.com/kamranp03/LeetCode-Problem/tree/master/2029-stone-game-ix) |
 | [2065-maximum-path-quality-of-a-graph](https://github.com/kamranp03/LeetCode-Problem/tree/master/2065-maximum-path-quality-of-a-graph) |
 | [2073-time-needed-to-buy-tickets](https://github.com/kamranp03/LeetCode-Problem/tree/master/2073-time-needed-to-buy-tickets) |
+| [2079-watering-plants](https://github.com/kamranp03/LeetCode-Problem/tree/master/2079-watering-plants) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/kamranp03/LeetCode-Problem/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/kamranp03/LeetCode-Problem/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/kamranp03/LeetCode-Problem/tree/master/2091-removing-minimum-and-maximum-from-array) |
@@ -930,6 +931,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1823-find-the-winner-of-the-circular-game](https://github.com/kamranp03/LeetCode-Problem/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/kamranp03/LeetCode-Problem/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [2073-time-needed-to-buy-tickets](https://github.com/kamranp03/LeetCode-Problem/tree/master/2073-time-needed-to-buy-tickets) |
+| [2079-watering-plants](https://github.com/kamranp03/LeetCode-Problem/tree/master/2079-watering-plants) |
 | [2105-watering-plants-ii](https://github.com/kamranp03/LeetCode-Problem/tree/master/2105-watering-plants-ii) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/kamranp03/LeetCode-Problem/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/kamranp03/LeetCode-Problem/tree/master/2295-replace-elements-in-an-array) |
